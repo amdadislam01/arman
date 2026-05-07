@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "title": "Scholarship Stream",
+    "category": "development",
+    "image": "./SchollarStream.png",
+    "description": "Scholar Stream is a full-stack web application designed to manage and streamline scholarship discovery, applications, and administration. It provides separate dashboards for users, moderators, and admins, ensuring a secure and role-based experience.",
+    "tech": ["React", "Tailwind CSS", "Node.js", "MongoDB", "Express.js"],
+    "liveLink": "https://scholar-stream-1.netlify.app",
+    "github": "https://github.com/a-h-arman-hussain/ScholarStream-client",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Edu Learn Platform",
+    "category": "development",
+    "image": "./EduLearn.png",
+    "description": "A clean, responsive online learning platform built with React — course browsing, details, authentication, and admin features.",
+    "tech": ["React", "Firebase", "Node.js", "Context API"],
+    "liveLink": "https://edu-learn-1.netlify.app",
+    "github": "https://github.com/a-h-arman-hussain/edu-learn-client",
+    "featured": false
+  },
+  {
+    "id": 3,
+    "title": "Glassmorphic UI Kit",
+    "category": "design",
+    "image": "/projects/design-system.jpg",
+    "description": "A high-fidelity UI kit focused on modern transparency effects and neo-minimalist aesthetics.",
+    "tech": ["Figma", "Adobe XD", "Glassmorphism"],
+    "liveLink": "",
+    "github": null,
+    "featured": true
+  },
+  {
+    "id": 4,
+    "title": "Foodverse Delivery UI",
+    "category": "design",
+    "image": "/projects/foodverse.jpg",
+    "description": "Visual identity and mobile-responsive interface design for a modern food delivery service.",
+    "tech": ["Figma", "Prototyping", "UX Research"],
+    "liveLink": "https://behance.net/arman-design",
+    "github": null,
+    "featured": false
+  },
+  {
+    "id": 5,
+    "title": "Skill Swap",
+    "category": "development",
+    "image": "./SkillSwap.png",
+    "description": "SkillSwap is a modern, community-driven platform designed to help people learn, teach, and exchange skills with others. Whether you’re a coder, designer, cook, or musician — SkillSwap connects you with learners and teachers around you.",
+    "tech": ["React", "Tailwind CSS", "Framer Motion", "Firebase"],
+    "liveLink": "https://skill-swap-1.netlify.app",
+    "github": "https://github.com/a-h-arman-hussain/skill-swap",
+    "featured": true
+  }
+]

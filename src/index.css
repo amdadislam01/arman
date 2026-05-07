@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* ডিফল্ট কার্সার হাইড করার জন্য */
+body {
+  cursor: none;
+}
+
+/* লিঙ্কে হোভার করলে ডিফল্ট কার্সার যাতে ফিরে না আসে */
+a,
+button {
+  cursor: none;
+}
+
+/* ১. পুরো স্ক্রলবার এরিয়া (সাদা ভাব দূর করার মেইন জায়গা) */
+::-webkit-scrollbar {
+  width: 6px; /* চিকন এবং স্লিক লুক */
+  background: #000000; /* এখানে আপনার সাইটের ব্যাকগ্রাউন্ড কালার দিন, সাদা থাকবে না */
+}
+
+/* ২. স্ক্রলবারের পেছনের ট্র্যাক (সাদা অংশটি এখানে থাকে) */
+::-webkit-scrollbar-track {
+  background: #020617; /* আপনার ডার্ক থিমের সাথে ম্যাচিং (যেমন: Slate-950) */
+  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.5); /* একটু ডেপথ দেওয়ার জন্য */
+}
+
+/* ৩. স্ক্রলবার থাম্ব (যেটা নড়াচড়া করে - ইন্ডিগো গ্লাস) */
+::-webkit-scrollbar-thumb {
+  background: rgba(99, 102, 241, 0.2); /* হালকা ইন্ডিগো */
+  border-radius: 100vw;
+  border: 1px solid rgba(255, 255, 255, 0.05); /* সূক্ষ্ম বর্ডার */
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+/* ৪. হোভার বা স্ক্রল করলে গ্লোয়িং ইফেক্ট */
+::-webkit-scrollbar-thumb:hover {
+  background: #6366f1; /* সলিড ইন্ডিগো */
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.6); /* নিওন গ্লো */
+}
+
+/* ৫. জয়েন্ট এবং বাটন (উপরে-নিচে যে অ্যারো থাকে সেগুলো হাইড করার জন্য) */
+::-webkit-scrollbar-button {
+  display: none;
+}
+
+/* Firefox এর জন্য */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #6366f1 #020617; /* থাম্ব কালার এবং ট্র্যাক কালার */
+}
