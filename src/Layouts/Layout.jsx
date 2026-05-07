@@ -1,7 +1,7 @@
 import React from "react";
 import Navbar from "../Page/Shared/Navbar/Navbar";
 import { Outlet } from "react-router";
-import arman from "../assets/arman.png";
+import arman from "../assets/Arman.png";
 import Footer from "../Page/Shared/Footer/Footer";
 
 const Layout = () => {
