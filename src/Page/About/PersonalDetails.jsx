@@ -92,7 +92,7 @@ const PersonalDetails = () => {
 
             {/* Bio Button: সাইজ এবং হোভার ইফেক্ট বাড়ানো হয়েছে */}
             <a
-              href="https://drive.google.com/file/d/161IDwKffJcN-nGXbahoARC4OTxqAQa_v/view?usp=drive_link"
+              href="https://drive.google.com/file/d/1EI02_e6k-qVrmnTsRV-3sBeKpjpTPqmi/view?usp=drive_link"
               target="_blank"
               rel="noopener noreferrer"
             >

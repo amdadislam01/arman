@@ -8,7 +8,7 @@ const EducationTimeline = () => {
       inst: "Al-Jamiatul Ahliya Darul Ulum Mueenul Islam Hathhazari, Chittagong",
       result: "GPA: A",
       year: "2026",
-      status: "Final Year",
+      status: "Passed",
     },
     {
       degree: "Fozilot (HSC Equiv.)",
