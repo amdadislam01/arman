@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { ExternalLink } from "lucide-react";
 import { FiArrowUpRight, FiGithub } from "react-icons/fi";
 import scholarStream from "../../assets/SchollarStream.png";
+import eduLearn from "../../assets/EduLearn.png";
 import { Link } from "react-router";
 
 const ProjectsSection = () => {
@@ -11,16 +12,16 @@ const ProjectsSection = () => {
       desc: "A real-time healthcare platform connecting blood donors with recipients through intelligent matching and verified donor networks.",
       tech: ["React.js", "Tailwind", "Node.js", "Express", "MongoDB", "Stripe"],
       image: scholarStream,
-      github: "https://github.com/a-h-arman-hussain/ScholarStream-client",
+      github: "https://github.com/abdulhakimarman/ScholarStream-client",
       demo: "https://scholar-stream-1.netlify.app/",
     },
     {
-      title: "Scholar Stream",
-      desc: "A real-time healthcare platform connecting blood donors with recipients through intelligent matching and verified donor networks.",
-      tech: ["React.js", "Tailwind", "Node.js", "Express", "MongoDB", "Stripe"],
-      image: scholarStream,
-      github: "https://github.com/a-h-arman-hussain/ScholarStream-client",
-      demo: "https://scholar-stream-1.netlify.app/",
+      title: "Edu Learn Platform",
+      image: eduLearn,
+      desc: "A clean, responsive online learning platform built with React — course browsing, details, authentication, and admin features.",
+      tech: ["React", "Firebase", "Node.js", "Context API"],
+      github: "https://github.com/abdulhakimarman/edu-learn-client",
+      demo: "https://edu-learn-1.netlify.app",
     },
   ];
 

@@ -54,7 +54,7 @@ const Footer = () => {
           {/* সোশ্যাল: মিনিমালিস্ট সার্কেল বাটন */}
           <div className="flex items-center gap-3">
             {[
-              { icon: FiGithub, url: "https://github.com/a-h-arman-hussain" },
+              { icon: FiGithub, url: "https://github.com/abdulhakimarman" },
               {
                 icon: FiLinkedin,
                 url: "https://www.linkedin.com/in/mohammed-abdul-hakim-arman",

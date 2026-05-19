@@ -7,7 +7,7 @@
     "description": "Scholar Stream is a full-stack web application designed to manage and streamline scholarship discovery, applications, and administration. It provides separate dashboards for users, moderators, and admins, ensuring a secure and role-based experience.",
     "tech": ["React", "Tailwind CSS", "Node.js", "MongoDB", "Express.js"],
     "liveLink": "https://scholar-stream-1.netlify.app",
-    "github": "https://github.com/a-h-arman-hussain/ScholarStream-client",
+    "github": "https://github.com/abdulhakimarman/ScholarStream-client",
     "featured": true
   },
   {
@@ -18,7 +18,7 @@
     "description": "A clean, responsive online learning platform built with React — course browsing, details, authentication, and admin features.",
     "tech": ["React", "Firebase", "Node.js", "Context API"],
     "liveLink": "https://edu-learn-1.netlify.app",
-    "github": "https://github.com/a-h-arman-hussain/edu-learn-client",
+    "github": "https://github.com/abdulhakimarman/edu-learn-client",
     "featured": false
   },
   {
@@ -51,7 +51,7 @@
     "description": "SkillSwap is a modern, community-driven platform designed to help people learn, teach, and exchange skills with others. Whether you’re a coder, designer, cook, or musician — SkillSwap connects you with learners and teachers around you.",
     "tech": ["React", "Tailwind CSS", "Framer Motion", "Firebase"],
     "liveLink": "https://skill-swap-1.netlify.app",
-    "github": "https://github.com/a-h-arman-hussain/skill-swap",
+    "github": "https://github.com/abdulhakimarman/skill-swap",
     "featured": true
   }
 ]

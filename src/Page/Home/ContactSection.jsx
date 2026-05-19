@@ -32,7 +32,7 @@ const ContactSection = () => {
     {
       id: 1,
       name: "GitHub",
-      url: "https://github.com/a-h-arman-hussain",
+      url: "https://github.com/abdulhakimarman",
       icon: FiGithub,
     },
     {

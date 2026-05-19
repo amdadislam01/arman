@@ -115,7 +115,7 @@ const Hero = () => {
                 {[
                   {
                     Icon: FiGithub,
-                    link: "https://github.com/a-h-arman-hussain",
+                    link: "https://github.com/abdulhakimarman",
                   },
                   {
                     Icon: FiLinkedin,

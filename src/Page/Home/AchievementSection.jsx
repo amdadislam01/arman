@@ -12,14 +12,14 @@ const AchievementSection = () => {
       provider: "Programming Hero",
       year: "2025",
       img: certificate_L1,
-      link: "#",
+      link: "https://drive.google.com/file/d/1vv9k3OfLh6LvJH9UI1n-h-YdyGe1nxgR/view?usp=sharing",
     },
     {
       title: "Black Belt From Programming Hero",
       provider: "Programming Hero",
       year: "2026",
       img: black_belt,
-      link: "#",
+      link: "https://drive.google.com/file/d/1Fxe2OqvVmkWJ3V1hFL0DQ34jDFubnyJj/view?usp=drive_link",
     },
   ];
 
@@ -34,7 +34,7 @@ const AchievementSection = () => {
       },
     },
   };
-  
+
   return (
     <section className="mt-20 relative bg-transparent flex flex-col items-center overflow-hidden">
       {/* হেডিং পার্ট */}
@@ -148,7 +148,7 @@ const AchievementSection = () => {
           className="group mt-16 mb-2 relative flex items-center gap-3 px-8 lg:px-10 py-3.5 lg:py-4 rounded-full text-[10px] lg:text-xs font-black tracking-widest uppercase overflow-hidden border border-white/20 bg-white/5 backdrop-blur-xl transition-all duration-500"
         >
           <span className="relative z-10 flex items-center gap-2 text-white">
-           View All Achievements
+            View All Achievements
           </span>
           <FiArrowUpRight className="group-hover:rotate-45 transition-transform duration-500 text-indigo-400" />
           {/* Mobile Layer: শুধু sm এ দেখা যাবে এবং সারাক্ষণ চলবে */}
