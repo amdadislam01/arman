@@ -60,8 +60,6 @@ const Projects = () => {
 
   return (
     <main className="min-h-screen relative py-20">
-      {/* সিনেমারটিক ব্যাকগ্রাউন্ড শিমার */}
-      <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-indigo-500/20 to-transparent" />
       {/* Header Section */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-10 mt-10 md:mt-0 mb-20">
         {/* মিনিমাল হেডার */}
@@ -69,26 +67,26 @@ const Projects = () => {
           <motion.span
             initial={{ opacity: 0, letterSpacing: "0.1em" }}
             whileInView={{ opacity: 1, letterSpacing: "0.5em" }}
-            className="text-[10px] font-bold text-indigo-400 uppercase block mb-3"
+            className="text-[10px] font-bold text-[#8b6f4e] uppercase block mb-3"
           >
             Selected Works
           </motion.span>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            className="text-3xl md:text-5xl font-black text-white tracking-tighter mb-4"
+            className="text-3xl md:text-5xl font-black text-[#1c1917] tracking-tighter mb-4"
           >
             My{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-white/30 italic">
+            <span className="text-transparent bg-clip-text bg-gradient-to-b from-[#1c1917] to-[#8b6f4e] italic">
               Projects.
             </span>
           </motion.h2>
           <div className="w-full">
-            <div className="w-40 md:w-64 h-[1.5px] bg-white/10 relative overflow-hidden">
+            <div className="w-40 md:w-64 h-[1.5px] bg-[#1c1917]/10 relative overflow-hidden">
               <motion.div
                 animate={{ left: ["-100%", "100%"] }}
                 transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
-                className="absolute inset-0 w-1/2 bg-gradient-to-r from-transparent via-indigo-500/50 to-transparent"
+                className="absolute inset-0 w-1/2 bg-gradient-to-r from-transparent via-[#8b6f4e] to-transparent"
               />
             </div>
           </div>
@@ -115,7 +113,7 @@ const Projects = () => {
                 <ProjectCard key={project.id} project={project} />
               ))
             ) : (
-              <div className="text-white/20 text-sm uppercase tracking-widest col-span-full text-center py-20 italic">
+              <div className="text-[#78716c] text-sm uppercase tracking-widest col-span-full text-center py-20 italic">
                 No projects found in this category.
               </div>
             )}
@@ -132,11 +130,11 @@ const Projects = () => {
             onClick={scrollToTop}
             whileHover={{
               scale: 1.1,
-              backgroundColor: "rgba(255,255,255,0.1)",
-              borderColor: "rgba(255,255,255,0.2)",
+              backgroundColor: "rgba(28,25,23,0.92)",
+              color: "#faf7f2",
             }}
             whileTap={{ scale: 0.9 }}
-            className="fixed bottom-10 right-10 z-50 w-12 h-12 rounded-full border border-white/10 bg-black/40 backdrop-blur-xl flex items-center justify-center text-white/40 transition-all shadow-[0_0_30px_rgba(0,0,0,0.5)] cursor-pointer"
+            className="fixed bottom-24 right-7 md:bottom-26 md:right-9 z-50 w-11 h-11 rounded-full border border-[#1c1917]/15 bg-[#fffdf9]/85 backdrop-blur-xl flex items-center justify-center text-[#1c1917] transition-all shadow-[0_12px_30px_rgba(28,25,23,0.12)] cursor-pointer"
           >
             <FaArrowUp size={16} />
           </motion.button>

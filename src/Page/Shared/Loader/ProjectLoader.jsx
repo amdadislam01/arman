@@ -4,14 +4,11 @@ import { FiBox } from "react-icons/fi"; // একটি মডার্ন প�
 
 const ProjectLoader = () => {
   return (
-    <div className="fixed inset-0 z-[9999] bg-[#030303] flex flex-col items-center justify-center overflow-hidden">
-      {/* 1. Background Ambient Glow (HomeLoader এর সাথে হুবহু মিল) */}
-      <div className="absolute w-[500px] h-[500px] bg-indigo-600/10 blur-[150px] rounded-full animate-pulse pointer-events-none" />
+    <div className="fixed inset-0 z-[9999] bg-[#faf7f2] flex flex-col items-center justify-center overflow-hidden">
+      <div className="absolute w-[500px] h-[500px] bg-[#e6d5bf]/50 blur-[150px] rounded-full animate-pulse pointer-events-none" />
 
       <div className="relative flex flex-col items-center">
-        {/* 2. Central Animated Rings (HomeLoader এর সিগনেচার) */}
         <div className="relative w-32 h-32 mb-10 flex items-center justify-center">
-          {/* Rotating Rings */}
           {[...Array(3)].map((_, i) => (
             <motion.div
               key={i}
@@ -21,12 +18,11 @@ const ProjectLoader = () => {
                 repeat: Infinity,
                 ease: "linear",
               }}
-              className="absolute inset-0 border-t-2 border-r-2 border-indigo-500/20 rounded-full"
+              className="absolute inset-0 border-t-2 border-r-2 border-[#8b6f4e]/35 rounded-full"
               style={{ padding: `${i * 8}px` }}
             />
           ))}
 
-          {/* Center Icon (ইমেজের বদলে এখানে প্রোজেক্ট আইকন) */}
           <motion.div
             initial={{ scale: 0.5, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
@@ -35,16 +31,14 @@ const ProjectLoader = () => {
               repeat: Infinity,
               repeatType: "reverse",
             }}
-            className="absolute inset-0 flex items-center justify-center text-4xl text-indigo-500 drop-shadow-[0_0_15px_rgba(99,102,241,0.5)]"
+            className="absolute inset-0 flex items-center justify-center text-4xl text-[#8b6f4e]"
           >
             <FiBox />
           </motion.div>
         </div>
 
-        {/* 3. Progress Bar & Text (HomeLoader এর স্টাইল) */}
         <div className="flex flex-col items-center space-y-6">
-          {/* Progress Bar Container */}
-          <div className="w-48 h-[2px] bg-white/5 rounded-full overflow-hidden relative">
+          <div className="w-48 h-[2px] bg-[#1c1917]/10 rounded-full overflow-hidden relative">
             <motion.div
               initial={{ left: "-100%" }}
               animate={{ left: "100%" }}
@@ -53,26 +47,24 @@ const ProjectLoader = () => {
                 repeat: Infinity,
                 ease: "easeInOut",
               }}
-              className="absolute top-0 bottom-0 w-1/2 bg-gradient-to-r from-transparent via-indigo-500 to-transparent shadow-[0_0_15px_rgba(99,102,241,0.8)]"
+              className="absolute top-0 bottom-0 w-1/2 bg-gradient-to-r from-transparent via-[#8b6f4e] to-transparent"
             />
           </div>
 
-          {/* Status Text */}
           <motion.div
             initial={{ opacity: 0 }}
-            animate={{ opacity: [0, 1, 0.5] }}
+            animate={{ opacity: [0.4, 1, 0.4] }}
             transition={{ duration: 2, repeat: Infinity }}
-            className="text-[10px] font-black uppercase tracking-[0.8em] text-white/30"
+            className="text-[10px] font-black uppercase tracking-[0.8em] text-[#57534e]"
           >
             Compiling Projects
           </motion.div>
         </div>
       </div>
 
-      {/* 4. Cyber Lines (HomeLoader এর ডেকোরেশন) */}
-      <div className="absolute top-0 left-0 w-full h-full pointer-events-none opacity-10">
-        <div className="absolute top-10 left-10 w-20 h-px bg-gradient-to-r from-indigo-500 to-transparent" />
-        <div className="absolute bottom-10 right-10 w-20 h-px bg-gradient-to-l from-indigo-500 to-transparent" />
+      <div className="absolute top-0 left-0 w-full h-full pointer-events-none opacity-40">
+        <div className="absolute top-10 left-10 w-20 h-px bg-gradient-to-r from-[#8b6f4e] to-transparent" />
+        <div className="absolute bottom-10 right-10 w-20 h-px bg-gradient-to-l from-[#8b6f4e] to-transparent" />
       </div>
     </div>
   );

@@ -27,16 +27,14 @@ const Achievements = () => {
   };
   return (
     <main className="min-h-screen relative">
-      {/* ১. শিমার এবং লাইট ইফেক্ট (সাদা ভাব দূর করে ইন্ডিগো গ্লো দিবে) */}
-      <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-indigo-500/20 to-transparent" />
       <div className="flex items-center justify-center min-h-screen text-center">
         <motion.h2
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          className="text-[18px] font-black text-white tracking-tighter"
+          className="text-[18px] font-black text-[#1c1917] tracking-tighter"
         >
           এই পেইজের কাজ চলমান আছে।{" "}
-          <span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-white/30 italic">
+          <span className="text-transparent bg-clip-text bg-gradient-to-b from-[#1c1917] to-[#8b6f4e] italic">
             দয়া করে পরে আবার চেক করুন। ধন্যবাদ !{" "}
           </span>
           😊
@@ -52,11 +50,11 @@ const Achievements = () => {
             onClick={scrollToTop}
             whileHover={{
               scale: 1.1,
-              backgroundColor: "rgba(255,255,255,0.1)",
-              borderColor: "rgba(255,255,255,0.2)",
+              backgroundColor: "rgba(28,25,23,0.92)",
+              color: "#faf7f2",
             }}
             whileTap={{ scale: 0.9 }}
-            className="fixed bottom-10 right-10 z-50 w-12 h-12 rounded-full border border-white/10 bg-black/40 backdrop-blur-xl flex items-center justify-center text-white/40 transition-all shadow-[0_0_30px_rgba(0,0,0,0.5)] cursor-pointer"
+            className="fixed bottom-24 right-7 md:bottom-26 md:right-9 z-50 w-11 h-11 rounded-full border border-[#1c1917]/15 bg-[#fffdf9]/85 backdrop-blur-xl flex items-center justify-center text-[#1c1917] transition-all shadow-[0_12px_30px_rgba(28,25,23,0.12)] cursor-pointer"
           >
             <FaArrowUp size={16} />
           </motion.button>

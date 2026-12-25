@@ -50,31 +50,31 @@ const CustomCursor = () => {
       {/* 1. মেইন সেন্টার ডট */}
       <motion.div
         style={{ x: cursorX, y: cursorY }}
-        className="fixed top-0 left-0 w-1.5 h-1.5 bg-white rounded-full z-[10000] -translate-x-1/2 -translate-y-1/2 shadow-[0_0_10px_white]"
+        className="fixed top-0 left-0 w-1.5 h-1.5 bg-[#1c1917] rounded-full z-[10000] -translate-x-1/2 -translate-y-1/2 shadow-[0_0_8px_rgba(28,25,23,0.2)]"
       />
 
-      {/* 2. মডার্ন আউটার রিং (এটিই মেইন প্রিমিয়াম লুক দিবে) */}
+      {/* 2. মডার্ন আউটার রিং */}
       <motion.div
         style={{ x: cursorX, y: cursorY }}
         animate={{
           scale: isHovering ? 2 : isClicking ? 0.8 : 1,
-          opacity: isHovering ? 1 : 0.4,
-          borderWidth: isHovering ? "1px" : "2px",
+          opacity: isHovering ? 0.9 : 0.45,
+          borderWidth: isHovering ? "1px" : "1.5px",
         }}
-        className="fixed top-0 left-0 w-10 h-10 border-indigo-500 rounded-full z-[9999] -translate-x-1/2 -translate-y-1/2 flex items-center justify-center"
+        className="fixed top-0 left-0 w-10 h-10 border-[#8b6f4e] rounded-full z-[9999] -translate-x-1/2 -translate-y-1/2 flex items-center justify-center"
       >
         {/* হোভার করলে ভেতরের ছোট ডট এর এনিমেশন */}
         <motion.div
           animate={{ scale: isHovering ? 1 : 0 }}
-          className="w-1 h-1 bg-indigo-500 rounded-full"
+          className="w-1 h-1 bg-[#8b6f4e] rounded-full"
         />
       </motion.div>
 
-      {/* 3. ইনভিজিবল গ্লো (HomeLoader এর সাথে ম্যাচিং) */}
+      {/* 3. সফট ওয়ার্ম গ্লো */}
       <motion.div
         style={{ x: cursorX, y: cursorY }}
-        animate={{ scale: isHovering ? 3 : 1.5 }}
-        className="fixed top-0 left-0 w-24 h-24 bg-indigo-500/10 blur-[40px] rounded-full z-[9998] -translate-x-1/2 -translate-y-1/2"
+        animate={{ scale: isHovering ? 2.5 : 1.3 }}
+        className="fixed top-0 left-0 w-24 h-24 bg-[#8b6f4e]/10 blur-[36px] rounded-full z-[9998] -translate-x-1/2 -translate-y-1/2"
       />
     </div>
   );

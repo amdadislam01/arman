@@ -1,6 +1,12 @@
 @import "tailwindcss";
 
-/* ডিফল্ট কার্সার হাইড করার জন্য */
+/* ডিফল্ট ব্যাকগ্রাউন্ড ও কার্সার সেটআপ */
+html,
+body {
+  background-color: #faf7f2;
+  color: #1c1917;
+}
+
 body {
   cursor: none;
 }
@@ -11,35 +17,31 @@ button {
   cursor: none;
 }
 
-
-/* ১. পুরো স্ক্রলবার এরিয়া (সাদা ভাব দূর করার মেইন জায়গা) */
+/* ১. পুরো স্ক্রলবার এরিয়া (Warm Cream থিম) */
 ::-webkit-scrollbar {
-  width: 6px; /* চিকন এবং স্লিক লুক */
-  background: #000000; /* এখানে আপনার সাইটের ব্যাকগ্রাউন্ড কালার দিন, সাদা থাকবে না */
+  width: 6px;
+  background: #f5efe6;
 }
 
-/* ২. স্ক্রলবারের পেছনের ট্র্যাক (সাদা অংশটি এখানে থাকে) */
+/* ২. স্ক্রলবারের পেছনের ট্র্যাক */
 ::-webkit-scrollbar-track {
-  background: #020617; /* আপনার ডার্ক থিমের সাথে ম্যাচিং (যেমন: Slate-950) */
-  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.5); /* একটু ডেপথ দেওয়ার জন্য */
+  background: #f2ebe0;
 }
 
-/* ৩. স্ক্রলবার থাম্ব (যেটা নড়াচড়া করে - ইন্ডিগো গ্লাস) */
+/* ৩. স্ক্রলবার থাম্ব (চারকোল ও ব্রোঞ্জ টোন) */
 ::-webkit-scrollbar-thumb {
-  background: rgba(99, 102, 241, 0.2); /* হালকা ইন্ডিগো */
+  background: rgba(139, 111, 78, 0.35);
   border-radius: 100vw;
-  border: 1px solid rgba(255, 255, 255, 0.05); /* সূক্ষ্ম বর্ডার */
-  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 253, 249, 0.6);
   transition: all 0.3s ease;
 }
 
-/* ৪. হোভার বা স্ক্রল করলে গ্লোয়িং ইফেক্ট */
+/* ৪. হোভার বা স্ক্রল করলে ডিপ চারকোল ইফেক্ট */
 ::-webkit-scrollbar-thumb:hover {
-  background: #6366f1; /* সলিড ইন্ডিগো */
-  box-shadow: 0 0 15px rgba(99, 102, 241, 0.6); /* নিওন গ্লো */
+  background: #1c1917;
 }
 
-/* ৫. জয়েন্ট এবং বাটন (উপরে-নিচে যে অ্যারো থাকে সেগুলো হাইড করার জন্য) */
+/* ৫. জয়েন্ট এবং বাটন */
 ::-webkit-scrollbar-button {
   display: none;
 }
@@ -47,5 +49,61 @@ button {
 /* Firefox এর জন্য */
 * {
   scrollbar-width: thin;
-  scrollbar-color: #6366f1 #020617; /* থাম্ব কালার এবং ট্র্যাক কালার */
+  scrollbar-color: rgba(139, 111, 78, 0.45) #f2ebe0;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Skills marquee smooth loop & hover pause */
+@keyframes marquee-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee-left {
+  animation: marquee-left 48s linear infinite;
+}
+
+.animate-marquee-right {
+  animation: marquee-right 52s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-marquee-left,
+.marquee-wrapper:hover .animate-marquee-right {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-left,
+  .animate-marquee-right {
+    animation: none;
+  }
+}
+
+/* Clean horizontal scrollbar hiding */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
