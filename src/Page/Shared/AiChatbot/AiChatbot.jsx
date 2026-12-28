@@ -914,11 +914,22 @@ ${error.message || "Please try again."}`,
                   exit={{ width: 0, opacity: 0 }}
                   className="absolute inset-y-0 left-0 z-20 flex w-[260px] flex-col border-r border-white/[0.07] bg-[#191d24] sm:relative"
                 >
-                  <div className="flex items-center gap-2 border-b border-white/[0.07] p-4">
-                    <MessageCircle size={17} className="text-[#e6b866]" />
-                    <span className="text-sm font-semibold text-[#e9d5b3]">
-                      Conversations
-                    </span>
+                  <div className="flex items-center justify-between border-b border-white/[0.07] p-4">
+                    <div className="flex items-center gap-2">
+                      <MessageCircle size={17} className="text-[#e6b866]" />
+                      <span className="text-sm font-semibold text-[#e9d5b3]">
+                        Conversations
+                      </span>
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={() => setSidebarOpen(false)}
+                      aria-label="Close history"
+                      className="rounded-lg p-2 text-[#aaa198] hover:bg-white/10 hover:text-white"
+                    >
+                      <X size={17} />
+                    </button>
                   </div>
 
                   <button
