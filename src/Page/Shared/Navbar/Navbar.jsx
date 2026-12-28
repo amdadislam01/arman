@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import armanProfile from "../../../assets/arman-profile.jpeg";
+import armanProfile from "../../../assets/arman-profile.png";
 import { Link, useLocation } from "react-router"; // useLocation যোগ করা হয়েছে
 
 const Navbar = () => {
@@ -45,11 +45,13 @@ const Navbar = () => {
           {/* লোগো */}
           <div className="relative group flex items-center justify-center h-10 w-10 min-w-[40px] rounded-full overflow-hidden border border-[#1c1917]/10 bg-[#f5efe6]">
             <Link to="/" aria-label="Go to home page">
-              <img
-                src={armanProfile}
-                alt="Arman"
-                className="w-full h-full object-cover z-10 transition-transform duration-500 group-hover:scale-110"
-              />
+              <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-full border-2 border-[#8b6f4e]">
+                <img
+                  src={armanProfile}
+                  alt="Arman"
+                  className="absolute inset-0 h-full w-full rounded-full object-cover object-center transition-transform duration-500 group-hover:scale-110"
+                />
+              </div>
               <div className="absolute inset-0 bg-gradient-to-tr from-[#8b6f4e]/10 via-transparent to-transparent z-20 pointer-events-none" />
             </Link>
           </div>

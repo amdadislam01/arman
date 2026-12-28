@@ -133,11 +133,6 @@ const Layout = () => {
           className="absolute inset-0 opacity-[0.025] mix-blend-multiply"
           style={{ backgroundImage: GRAIN_TEXTURE }}
         />
-
-        {/* ডেস্কটপ সাইড আর্কিটেকচারাল গাইড লাইন */}
-        <div className="hidden xl:block absolute inset-y-0 left-1/2 -translate-x-1/2 w-full max-w-7xl px-20">
-          {/* <div className="w-full h-full border-x border-[#1c1917]/[0.06]" /> */}
-        </div>
       </div>
 
       {/* ৩. কন্টেন্ট লেয়ার */}
